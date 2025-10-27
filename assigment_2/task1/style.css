@@ -1,0 +1,58 @@
+body{
+border: 5px solid green;
+height: 1000px;
+}
+.Victoria{
+    color: skyblue;
+    box-shadow: 4px solid red;
+    border: solid red;
+}
+.fresh{
+border: 5px solid orange;
+color: skyblue;
+}
+.no{
+    color: skyblue;
+    border: 5px solid purple;
+    box-shadow: 5px solid  ;
+    width: 75px;
+    margin-top: -115px;
+    margin-left: 10px;
+    
+    
+}
+.Spatulas{
+    color: skyblue;
+    border: 5px solid blue ;
+        height: 100px;
+        margin-top: -10px;
+        padding-left: 100px;
+margin-bottom: 10px;
+}
+.yesterday{
+    padding-right: 200px;
+}
+.na{
+    color: skyblue;
+    border: 5px solid purple;
+    margin-top: 100px;
+    width: 70px;
+    padding-top: 50px;
+    height: 20px;
+    margin-left: 10px;
+    padding: 10px;
+    
+}
+.cookie{
+    color: skyblue;
+    border: 5px solid blue;
+    height:200px;
+    margin-top: -100px;
+        box-shadow: 5px solid ;
+        padding-left: 120px;
+padding-top: 50px;
+}
+.lorem{
+    color: skyblue;
+    margin-right: 50px;
+}

@@ -1,0 +1,20 @@
+body{
+
+}
+.victorai{
+    border: solid ;
+    background-color: aqua;
+    padding-left:1400px;
+}
+.h2{
+    border: solid chocolate;
+    background-color: cornsilk;
+    height: 200px;
+    margin-top: 10px;
+}
+.h22{
+    border: solid cyan;
+    background-color: cornsilk;
+    height: 250px;
+    margin-top: 10px;
+}

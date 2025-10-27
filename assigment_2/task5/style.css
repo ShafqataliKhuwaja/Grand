@@ -1,0 +1,33 @@
+body{
+border:10px solid cadetblue;
+}
+.border{
+    border:8px solid black;
+}
+.victoria{
+    border: solid cornflowerblue;
+    background-color: aqua;
+    padding-left: 1250px;
+    margin-top: 10px;
+}
+.friends{
+    border: solid palevioletred;
+    background-color: darkgray;
+    width: 150px;
+    margin-top: 10px;
+    margin-left: 0px;
+}
+.stapulas{
+    border: solid pink;
+    background-color: palevioletred;
+    width: 1500px;
+    margin-left: 200px;
+    margin-top: -180px;
+
+}
+.cookie{
+    border: solid cornflowerblue;
+    background-color: aquamarine;
+    margin-left: 200px;
+    margin-top: 10px;
+}

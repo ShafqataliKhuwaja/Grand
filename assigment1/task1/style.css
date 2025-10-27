@@ -1,0 +1,94 @@
+body{
+color: purple;
+background-color: orangered;
+margin: 30px;
+padding: 10px;
+}
+.name{
+    border: 4px solid white;
+    background:orangered;
+    color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding:10px ;
+}
+.email{
+     border: 4px solid white;
+    background:orangered;
+   color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding:10px ;
+}
+.Phone{
+      border: 4px solid white;
+    background:orangered;
+      color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding:10px ;
+}
+.Address{
+    border: 4px solid white;
+    background:orangered;
+      color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding: 10px;
+}
+.box{
+    border: 50px solid white;
+}
+.Postcode{
+    border: 4px solid white;
+    background:orangered;
+      color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding:10px ;
+}
+.Country{
+     border: 4px solid white;
+    background:orangered;
+      color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding:10px ;
+}
+.Cardtype{
+      border: 4px solid white;
+    background:orangered;
+      color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding:10px ;
+}
+.Cardnumber{
+    
+      border: 4px solid white;
+    background:orangered;
+      color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding:10px ;
+}
+.SecuratyCard{
+     border: 4px solid white;
+    background:orangered;
+      color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding:10px ;
+}
+.nameoncard{
+     border: 4px solid white;
+    background:orangered;
+      color: black;
+    border-radius:7px  ;
+    margin: opx;
+    padding:10px ;
+}
+.footer{
+    border: 4px solid black;
+    background-color: skyblue;
+}

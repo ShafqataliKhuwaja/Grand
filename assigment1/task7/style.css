@@ -1,0 +1,41 @@
+body{
+background-color:black;
+
+}
+.p{
+    color: white;
+    justify-content: end;
+    gap: 10px;
+    margin: 30px;
+}
+.Headerone{
+    color: white;
+    justify-content: end;
+    margin: -50px;
+    padding: 20px;
+    display: flex;
+    gap: 5px;
+}
+.website{
+    color: white;
+    padding: 100px;
+    margin: 50px;
+
+}
+.helo{
+    color: white;
+    padding: 0px;
+    margin: 100px;
+}
+.image{
+    border-bottom: 50px solid darkgray;
+    background-color: darkgrey;
+    width: 500px;
+    height: 300px;
+    text-align: center;
+    margin-left: 900px;
+    justify-content: end;
+    display: flex;
+    margin-bottom: 1000px;
+    
+}

@@ -1,0 +1,25 @@
+body{
+    border:10px  solid black;
+    
+    padding: 10px;
+}
+.hyper{
+    background-color: aquamarine;
+    border: solid coral;
+    border-radius: 7px;
+}
+.text{
+    border: solid chocolate;
+    background-color: blue;
+}
+.multiple{
+    border: solid chartreuse;
+    background-color: brown;
+}
+.next{
+    border: solid black;
+    background-color:blue;
+    width: 100px;
+    margin-left: 1550px;
+    margin-bottom: 100px;
+}
